@@ -100,7 +100,7 @@ jobs:
       - uses: jlumbroso/free-disk-space@v2.0.0
         with:
           swap-storage: false
-      - uses: pierotofy/set-swap-space@v1.0
+      - uses: pierotofy/set-swap-space@fc79b3f67fa8a838184ce84a674ca12238d2c761
         with:
           swap-size-gb: 20
       - name: Install Nix
@@ -132,7 +132,7 @@ jobs:
       - uses: jlumbroso/free-disk-space@v2.0.0
         with:
           swap-storage: false
-      - uses: pierotofy/set-swap-space@v1.0
+      - uses: pierotofy/set-swap-space@fc79b3f67fa8a838184ce84a674ca12238d2c761
         with:
           swap-size-gb: 20
       - name: Install Nix
