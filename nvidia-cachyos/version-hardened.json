@@ -15,6 +15,11 @@
       "name": "0002-fix-dp-add-Bigscreen-Beyond-VR-headset-to-WAR-databa.patch",
       "url": "https://raw.githubusercontent.com/CachyOS/kernel-patches/master/7.3/misc/nvidia/0002-fix-dp-add-Bigscreen-Beyond-VR-headset-to-WAR-databa.patch",
       "hash": "sha256-cNwTepvW6VrkueKWrMJNPhOhOHhsb13VSdy806MwWQY="
+    },
+    {
+      "name": "0006-fix-rmapi-insert-DMA-mapping-before-DevMemoryTable-e.patch",
+      "url": "https://raw.githubusercontent.com/CachyOS/kernel-patches/master/7.3/misc/nvidia/0006-fix-rmapi-insert-DMA-mapping-before-DevMemoryTable-e.patch",
+      "hash": "sha256-pgOYvEjakdQxkCeKu7c7aytJueJIcHkEh+EwHGtmmJw="
     }
   ]
 }
